@@ -97,5 +97,17 @@ Response Body (wenn eine poiId mitgegeben wurde):
     "location": [102.1, 31,2],
     "image": "s3_bucket_reference_thing"
 }
+```
 
+## GET /routes
+Gibt eine gefilterte Liste aller Routen zurück.
+
+Query Parameter:
+- name (optional): 
+
+Response Body (wenn eine poiId mitgegeben wurde):
+```json
+{
+    
+}
 ```
