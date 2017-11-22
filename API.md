@@ -11,16 +11,48 @@ Query Parameter:
 Response Body:
 ```json
 {
-    "routeId": 1,
-    "points": [[10.1, 17.2], [42.0, 120.3]],
-    "startpoint": [10.1, 17.2],
-    "endpoint": [42.0, 120.3],
-    "distance": 12.3,
-    "elevations": [200, 300],
-    "duration": 72,
-    "startCountry": "Deutschland",
-    "endCountry": "Spanien",
-    "sponsorPricePerKm": 100
+   "id":1,
+  "name": "Tolle Route",
+   "points":[
+      [
+         10.1,
+         17.2
+      ],
+      [
+         42.0,
+         120.3
+      ]
+   ],
+   "startpoint":[
+      10.1,
+      17.2
+   ],
+   "endpoint":[
+      42.0,
+      120.3
+   ],
+   "distance":12.3,
+   "elevations":[
+      200,
+      300
+   ],
+   "duration":72,
+   "startCountry":"Deutschland",
+   "endCountry":"Spanien",
+   "sponsorPricePerKm":100,
+   "pois":[
+      {
+         "id":17,
+         "name":"Spannendes Monument",
+         "desciption":"Dieses Monument sollte jeder gesehen haben",
+         "location":[
+            102.1,
+            31,
+            2
+         ],
+         "image":"s3_bucket_reference_thing"
+      }
+   ]
 }
 ```
 
