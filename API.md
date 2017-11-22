@@ -104,8 +104,14 @@ Gibt eine gefilterte Liste aller Routen zurück.
 
 Query Parameter:
 - name (optional): 
+- startCountry(optional):
+- endCountry(optional):
+- minDistance(optional):
+- maxDistance(optional):
+- minDuration(optional):
+- maxDuration(optional):
 
-Response Body (wenn eine poiId mitgegeben wurde):
+Response Body (wenn ... mitgegeben wurde):
 ```json
 {
     
