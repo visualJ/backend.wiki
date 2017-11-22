@@ -6,7 +6,7 @@ Hier werden die API Aufrufe beschrieben und dokumentiert.
 Gibt alle Details zu einer Route zurück
 
 Query Parameter:
-- routeId: die ID der Route die zurückgegeben werden soll
+- id: die ID der Route die zurückgegeben werden soll
 
 Response Body:
 ```json
