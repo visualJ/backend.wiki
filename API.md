@@ -11,74 +11,123 @@ Query Parameter:
 Response Body:
 ```json
 {
-  "id": 17,
-  "name": "Tolle Route",
-  "points": [
-    [
-      10.1,
-      17.2
-    ],
-    [
-      42,
-      120.3
-    ]
-  ],
-  "startPoint": [
-    10.1,
-    17.2
-  ],
-  "endPoint": [
-    42,
-    120.3
-  ],
-  "distance": 12.3,
-  "elevations": [
-    200,
-    300
-  ],
-  "duration": 72,
-  "startCountry": "Deutschland",
-  "endCountry": "Spanien",
-  "sponsorPricePerKm": 100,
-  "pois": [
-    {
-      "id": 17,
-      "name": "Spannendes Monument",
-      "desciption": "Dieses Monument sollte jeder gesehen haben",
-      "location": [
-        102.1,
-        31,
-        2
-      ],
-      "image": "s3_bucket_reference_thing"
-    }
-  ],
-  "stories": [
-    {
-      "id": 1,
-      "text": "Das ist der Text",
-      "title": "Tolle Story",
-      "media": [
-        {
-          "type": "image",
-          "reference": "s3_bucket_reference_thing"
-        },
-        {
-          "type": "video",
-          "reference": "s3_bucket_reference_thing2"
-        },
-        {
-          "type": "audio",
-          "reference": "s3_bucket_reference_thing3"
-        }
-      ],
-      "point": [
-        15.3,
-        74.8
-      ],
-      "creationDate": 1511349112
-    }
-  ]
+   "id":1,
+   "name":"Tolle Route",
+   "points":[
+      [7.626335620, 50.31643520],
+      [7.626045940, 50.31633930],
+      [7.625927240, 50.31630920],
+      [7.626092030, 50.31634150]
+   ],
+   "startPoint":[10.1, 17.2],
+   "endPoint":[42.0, 120.3],
+   "distance":12.3,
+   "elevations":[200, 300],
+   "duration":72,
+   "difficultyAvg":3.8,
+   "ratingAvg":2.7,
+   "startCountry":"Deutschland",
+   "endCountry":"Spanien",
+   "sponsorPricePerKm":100,
+   "pois":[
+      {
+         "id":13,
+         "name":"Spannendes Monument 2",
+         "description":" Dieses Monument sollte niemand gesehen haben und nun folgt: Damit Ihr indess erkennt, woher dieser ganze Irrthum gekommen ist, und weshalb man die Lust anklagt und den Schmerz lobet.",
+         "location":[102.1, 31,2],
+         "media":[
+            {
+               "type":"image",
+               "reference":"s3_bucket_reference_thing"
+            },
+            {
+               "type":"audio",
+               "reference":"s3_bucket_reference_thing3"
+            }
+         ]
+      },
+      {
+         "id":17,
+         "name":"Spannendes Monument",
+         "description":" Dieses Monument sollte jeder gesehen haben und nun folgt: Damit Ihr indess erkennt, woher dieser ganze Irrthum gekommen ist, und weshalb man die Lust anklagt und den Schmerz lobet.",
+         "location":[102.1, 31, 2],
+         "media":[
+            {
+               "type":"image",
+               "reference":"s3_bucket_reference_thing"
+            },
+            {
+               "type":"audio",
+               "reference":"s3_bucket_reference_thing3"
+            }
+         ]
+      }
+   ],
+   "stories":[
+      {
+         "id":1,
+         "text":"Das ist ein ganz toller dext er Story: Damit Ihr indess erkennt, woher dieser ganze Irrthum gekommen ist, und weshalb man die Lust anklagt und den Schmerz lobet, so will ich Euch Alles eröffnen und auseinander setzen, was jener Begründer der Wahrheit und gleichsam Baumeister des glücklichen Lebens selbst darüber gesagt hat.",
+         "title":"Tolle Story",
+         "media":[
+            {
+               "type":"image",
+               "reference":"s3_bucket_reference_thing"
+            },
+            {
+               "type":"video",
+               "reference":"s3_bucket_reference_thing2"
+            },
+            {
+               "type":"audio",
+               "reference":"s3_bucket_reference_thing3"
+            }
+         ],
+         "point":[15.3, 74.8],
+         "creationDate":1511349112
+      }
+   ],
+   "ratings":[
+      {
+         "id":1,
+         "userName":"HansGeorg3000",
+         "rating":3,
+         "duration":6,
+         "difficulty":3,
+         "creationDate":1511346112,
+         "comment":"Ganz geil, gibt aber geilere!"
+      },
+      {
+         "id":2,
+         "userName":"Alpenflitzer76",
+         "rating":5,
+         "duration":5,
+         "difficulty":4,
+         "creationDate":1511336112,
+         "comment":"Oberhammer! Haste nit gesehn!"
+      }
+   ],
+   "sponsorParts":[
+      {
+         "id":1,
+         "sponsorId":"1001",
+         "sponsoredId":"2001",
+         "startPoint":[7.626335620, 50.31643520],
+         "endPoint":[7.620002200, 50.31549230],
+         "distance":35,
+         "price":3500,
+         "comment":"Wir möchten das Rote Kreuz für die tolle Arbeit bei der Flüchtlingshilfe danken."
+      },
+      {
+         "id":2,
+         "sponsorId":"1002",
+         "sponsoredId":"2002",
+         "startPoint":[7.616762280, 50.31397620],
+         "endPoint":[7.620710430, 50.31937490],
+         "distance":25,
+         "price":2500,
+         "comment":"Für die Kinder in Afrika."
+      }
+   ]
 }
 ```
 
