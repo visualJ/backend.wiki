@@ -82,23 +82,6 @@ Response Body:
 }
 ```
 
-## GET /poi
-Gibt eine Liste aller Points of Interest oder einen bestimmten poi zurück.
-
-Query Parameter:
-- poiId (optional): die Id eines zurückzugebenden POIs
-
-Response Body (wenn eine poiId mitgegeben wurde):
-```json
-{
-    "poiId": 17,
-    "name": "Spannendes Monument",
-    "desciption": "Dieses Monument sollte jeder gesehen haben",
-    "location": [102.1, 31,2],
-    "image": "s3_bucket_reference_thing"
-}
-```
-
 ## GET /routes
 Gibt eine gefilterte Liste aller Routen zurück.
 
@@ -116,4 +99,29 @@ Response Body (wenn ... mitgegeben wurde):
 {
     
 }
+```
+
+## GET /sponsors
+Gibt eine Liste aller Sponsoren zurück.
+
+Response Body:
+```json
+[
+  {
+    "id": 1001,
+    "name": "Telekom",
+    "desciption": "Die Telekom ist ein führender Hersteller in Kommunikationsbereich.",
+    "trackColor": "#FF0000",
+    "imageSmall": "s3_bucket_reference_thing",
+    "imageLarge": "s3_bucket_reference_thing"
+  },
+  {
+    "id": 1002,
+    "name": "Amazon",
+    "desciption": "Amazon ist der führender Hersteller im E-Commerce!",
+    "trackColor": "#FFFF00",
+    "imageSmall": "s3_bucket_reference_thing",
+    "imageLarge": "s3_bucket_reference_thing"
+  }
+]
 ```
