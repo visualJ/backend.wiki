@@ -174,3 +174,27 @@ Response Body:
   }
 ]
 ```
+
+## POST /add-rating
+Fügt der Route mit der, im routeId Query Parameter, mitgegeben id ein neues Rating hinzu.
+Es wird als Antwort die id der des Ratings zurückgeliefert.
+
+Query Parameter:
+- routeId: Die id der Route, welcher das Rating hinzugefügt werden soll
+
+Request Body:
+{
+    "comment": "TestApiDeployment",
+    "creationDate": 1512238662,
+    "difficulty": 4,  
+    "duration":351,
+    "rating":2,
+    "userName":"NameDesUsers"
+}
+
+Response Body:
+```json
+{
+   "id": 124124124
+}
+```
