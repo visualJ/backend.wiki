@@ -183,6 +183,7 @@ Query Parameter:
 - routeId: Die id der Route, welcher das Rating hinzugefügt werden soll
 
 Request Body:
+```json
 {
     "comment": "TestApiDeployment",
     "creationDate": 1512238662,
@@ -191,7 +192,7 @@ Request Body:
     "rating":2,
     "userName":"NameDesUsers"
 }
-
+```
 Response Body:
 ```json
 {
