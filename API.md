@@ -2,6 +2,13 @@
 
 Hier werden die API Aufrufe beschrieben und dokumentiert.
 
+- [GET /route-detail](#get-route-detail)
+- [GET /routes](#get-routes)
+- [GET /sponsors](#get-sponsors)
+- [POST /add-rating](#post-add-rating)
+- [GET /media](#get-media)
+- [POST /media](#post-media)
+
 ## GET /route-detail
 Gibt alle Details zu einer Route zurück
 
@@ -199,3 +206,30 @@ Response Body:
    "id": 124124124
 }
 ```
+
+## GET /media
+Liefert eine Mediendatei aus dem s3 zurück.
+
+Query Parameter:
+- id: die ID der Datei bzw. der Key im s3
+
+Es wird direkt das file inklusive MIME-Type zurückgeliefert. Dieser Request kann also im src Attribut in einem `<img>` verwendet werden.
+
+``` html
+<img src='http:// [...] /api/media?id=my_file.jpg'>
+```
+
+## POST /media
+Lädt eine Mediendatei zum s3 hoch.
+
+Hier muss eine multipart/form-data Anfrage gestellt werden. Die binären Daten werden im Feld `media_file` übermittelt.
+
+Von HTML aus sähe das in etwa so aus:
+``` html
+<form action="http:// [...] /api/media" method="post" enctype="multipart/form-data">
+    <input type="file" name="media_file">
+    <input type="submit">
+</form>
+```
+
+Von Angular aus kann man das so machen: https://stackoverflow.com/questions/28902727/multipart-request-with-angularjs
