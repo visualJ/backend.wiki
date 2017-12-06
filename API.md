@@ -233,3 +233,12 @@ Von HTML aus sähe das in etwa so aus:
 ```
 
 Von Angular aus kann man das so machen: https://stackoverflow.com/questions/28902727/multipart-request-with-angularjs
+
+Response:
+``` json
+{
+   "Success":true,
+   "id":"3164275my_image.jpg",
+   "Content-Type":"image/jpeg"
+}
+```
