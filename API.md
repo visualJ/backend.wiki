@@ -8,6 +8,7 @@ Hier werden die API Aufrufe beschrieben und dokumentiert.
 - [POST /add-rating](#post-add-rating)
 - [GET /media](#get-media)
 - [POST /media](#post-media)
+- [GET /check-sponsoring](#get-check-sponsoring)
 
 ## GET /route-detail
 Gibt alle Details zu einer Route zurück
@@ -240,5 +241,29 @@ Response:
    "Success":true,
    "id":"3164275my_image.jpg",
    "Content-Type":"image/jpeg"
+}
+```
+## GET /check-sponsoring
+Prüft ob ein Routenabschnitt gesponsert werden kann und gibt relevante Informationen zurück.
+
+Query Parameter:
+- id: die Routen Id
+- x1: x-Koordinate des ersten Punktes
+- x2: x-Koordinate des zweiten Punktes
+- y1: y-Koordinate des ersten Punktes
+- y2: y-Koordinate des zweiten Punktes
+
+``` json
+{
+  "distance": 10.13658633987749,
+  "price": 1013.6586339877489,
+  "start_point": [
+    7.62578154,
+    50.3163205
+  ],
+  "end_point": [
+    7.62622614,
+    50.3165709
+  ]
 }
 ```
