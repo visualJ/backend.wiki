@@ -182,13 +182,20 @@ Response Body:
   }
 ]
 ```
+## POST /add-story
+Query Parameter:
+- id: Die id der Route, welcher das Rating hinzugefügt werden soll
+
+## POST /add-poi
+Query Parameter:
+- id: Die id der Route, welcher das Rating hinzugefügt werden soll
 
 ## POST /add-rating
 Fügt der Route mit der, im routeId Query Parameter, mitgegeben id ein neues Rating hinzu.
 Es wird als Antwort die id der des Ratings zurückgeliefert.
 
 Query Parameter:
-- routeId: Die id der Route, welcher das Rating hinzugefügt werden soll
+- id: Die id der Route, welcher das Rating hinzugefügt werden soll
 
 Request Body:
 ```json
