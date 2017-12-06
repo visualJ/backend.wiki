@@ -187,6 +187,15 @@ Query Parameter:
 - id: Die id der Route, welcher das Rating hinzugefügt werden soll
 Request Body:
 ```json
+{"name":"super tolles ding",
+ "location":[10.10,10.2],
+ "description":"asfasf",
+ "media":[
+     {"reference":"test2.jpg",
+      "type":"image"}
+  ]
+}
+
 ```
 
 ## POST /add-poi
