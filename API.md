@@ -253,6 +253,7 @@ Query Parameter:
 - y1: y-Koordinate des ersten Punktes
 - y2: y-Koordinate des zweiten Punktes
 
+Response:
 ``` json
 {
   "distance": 10.13658633987749,
