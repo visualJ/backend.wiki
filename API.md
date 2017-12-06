@@ -5,6 +5,8 @@ Hier werden die API Aufrufe beschrieben und dokumentiert.
 - [GET /route-detail](#get-route-detail)
 - [GET /routes](#get-routes)
 - [GET /sponsors](#get-sponsors)
+- [POST /add-story](#post-add-story)
+- [POST /add-poi](#post-add-poi)
 - [POST /add-rating](#post-add-rating)
 - [GET /media](#get-media)
 - [POST /media](#post-media)
@@ -183,31 +185,77 @@ Response Body:
 ]
 ```
 ## POST /add-story
+Fügt der Route, mit der im url parameter übergebenen id, eine neue Story hinzu.
+Die Daten für das Story Objekt werden im Body mitgegeben.
+Zurückgegeben wird die für das Story Objekt erzeugte id.
+
 Query Parameter:
 - id: Die id der Route, welcher das Rating hinzugefügt werden soll
+
 Request Body:
 ```json
-{"name":"super tolles ding",
- "location":[10.10,10.2],
- "description":"asfasf",
- "media":[
-     {"reference":"test2.jpg",
-      "type":"image"}
-  ]
+{
+   "text":"apigatewaytest",
+   "creationDate":1524924248,
+   "title":"DerTitel",
+   "userName":"DerAdder",
+   "media":[
+      {
+         "reference":"test.jpg",
+         "type":"image"
+      }
+   ],
+   "point":[
+      10.2,
+      10.3
+   ]
 }
+```
 
+Response Body:
+```json
+{
+   "id": 124124124
+}
 ```
 
 ## POST /add-poi
+Fügt der Route, mit der im URL Query Parameter übergebenen id, eine neuen PoI hinzu.
+Die Daten für das PoI Objekt werden im Body mitgegeben.
+Zurückgegeben wird die für das PoI Objekt erzeugte id.
+
 Query Parameter:
 - id: Die id der Route, welcher das Rating hinzugefügt werden soll
 
 Request Body:
 ```json
+{
+   "name":"super tolles ding api Gateway pü",
+   "location":[
+      10.10,
+      10.2
+   ],
+   "description":"asfasf",
+   "media":[
+      {
+         "reference":"test2.jpg",
+         "type":"image"
+      }
+   ]
+}
 ```
+
+Response Body:
+```json
+{
+   "id": 124124124
+}
+```
+
 ## POST /add-rating
-Fügt der Route mit der, im routeId Query Parameter, mitgegeben id ein neues Rating hinzu.
+Fügt der Route, mit der im id Query Parameter, mitgegeben id ein neues Rating hinzu.
 Es wird als Antwort die id der des Ratings zurückgeliefert.
+Zurückgegeben wird die für das Rating Objekt erzeugte id.
 
 Query Parameter:
 - id: Die id der Route, welcher das Rating hinzugefügt werden soll
