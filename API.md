@@ -11,6 +11,7 @@ Hier werden die API Aufrufe beschrieben und dokumentiert.
 - [GET /media](#get-media)
 - [POST /media](#post-media)
 - [GET /check-sponsoring](#get-check-sponsoring)
+- [POST /add-sponsor-part](#add-sponsor-part)
 
 ## GET /route-detail
 Gibt alle Details zu einer Route zurück
@@ -338,3 +339,8 @@ Response:
   ]
 }
 ```
+
+## POST /add-sponsor-part
+
+Query Parameter:
+
