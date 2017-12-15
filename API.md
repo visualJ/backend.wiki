@@ -329,11 +329,11 @@ Response:
 {
   "distance": 10.13658633987749,
   "price": 1013.6586339877489,
-  "start_point": [
+  "startPoint": [
     7.62578154,
     50.3163205
   ],
-  "end_point": [
+  "endPoint": [
     7.62622614,
     50.3165709
   ]
