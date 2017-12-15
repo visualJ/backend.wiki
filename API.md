@@ -11,7 +11,7 @@ Hier werden die API Aufrufe beschrieben und dokumentiert.
 - [GET /media](#get-media)
 - [POST /media](#post-media)
 - [GET /check-sponsoring](#get-check-sponsoring)
-- [POST /add-sponsor-part](#add-sponsor-part)
+- [POST /add-sponsor-part](#post-add-sponsor-part)
 
 ## GET /route-detail
 Gibt alle Details zu einer Route zurück
@@ -341,6 +341,28 @@ Response:
 ```
 
 ## POST /add-sponsor-part
+TODO
 
 Query Parameter:
+- id: die Routen Id
 
+Request Body:
+```json
+{
+   "comment":"Comment",
+   "endPoint":[
+      7.62622614,
+      50.3165709
+   ],
+   "sponsoredId":"2222",
+   "sponsorId":"1111",
+   "startPoint":[
+      7.62578154,
+      50.3163205
+   ]
+}
+```
+Response Body:
+```json
+
+```
