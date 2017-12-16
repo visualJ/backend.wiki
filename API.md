@@ -341,7 +341,8 @@ Response:
 ```
 
 ## POST /add-sponsor-part
-TODO
+Fügt einen Sponsorpart der Route, mit der im Query Parameter übergebenen id, hinzu.
+
 
 Query Parameter:
 - id: die Routen Id
@@ -362,7 +363,15 @@ Request Body:
    ]
 }
 ```
-Response Body:
+Response Body (Wenn eine Kollision erkannt wurde mit einem anderen Sponsorpart):
 ```json
-
+{
+    "Success:": false
+}
+```
+Response Body (Keine Kollision->Sponsorpart wurde der Route hinzugefügt):
+```json
+{
+   "id": 124124124
+}
 ```
