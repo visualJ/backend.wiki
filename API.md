@@ -311,7 +311,7 @@ Response:
 {
    "Success":true,
    "id":"3164275my_image.jpg",
-   "Content-Type":"image/jpeg"
+   "type":"image/jpeg"
 }
 ```
 ## GET /check-sponsoring
