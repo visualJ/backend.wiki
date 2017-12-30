@@ -355,8 +355,8 @@ Request Body:
       7.62622614,
       50.3165709
    ],
-   "sponsoredId":"2222",
-   "sponsorId":"1111",
+   "sponsoredId":2222,
+   "sponsorId":1111,
    "startPoint":[
       7.62578154,
       50.3163205
